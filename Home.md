@@ -1,1 +1,1 @@
-Welcome to the oc-vremote wiki!
+This wiki explains some aspects of the program.
