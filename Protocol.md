@@ -11,7 +11,7 @@ This page describes the protocol used by the client and the server.
 00 00 0C -- length
          48 65 6C 6C 6F 2C 20 77 6F 72 6C 64 -- the "hello, world" string in the hex representation
 ```
-* `bool` is the boolean type that can be either `true` of `false`. In the former case, it's encoded with the `FF` bytes, and if the value is false, the encoded value is `00`.
+* `bool` is the boolean type that can be either `true` of `false`. In the former case, it's encoded with the `FF` byte, and if the value is false, the encoded value is `00`.
   * A `bool` value `true` is represented in the following sequence of bytes: `FF`.
 * `vector` is the variable-length array of elements of the same type. It's preceded by the three-bytes-long size (the amount of elements, not the total length of the data), and followed by the elements.
   * A `vector` of three `string`s: `"oh"`, `"my"`, `"dog"` is encoded like this:
